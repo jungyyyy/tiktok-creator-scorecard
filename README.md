@@ -28,7 +28,7 @@ is a lightweight version of our core feedback engine.
 
 ## Live Demo
 
-🔗 [Try it here](........)
+🔗 [Try it here](https://tiktok-creator-scorecard.vercel.app/)
 
 ## Tech Stack
 
