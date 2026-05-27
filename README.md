@@ -34,5 +34,27 @@ is a lightweight version of our core feedback engine.
 
 - Next.js 14
 - Tailwind CSS
-- OpenAI API (GPT-4o)
+- Google Gemini API (gemini-2.5-flash)
 - Deployed on Vercel
+
+## Getting Started
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Copy the environment file and add your Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey):
+
+   ```bash
+   cp .env.example .env.local
+   ```
+
+3. Run the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open [http://localhost:3000](http://localhost:3000) and enter a TikTok creator handle.
